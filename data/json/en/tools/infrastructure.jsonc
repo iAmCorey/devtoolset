@@ -45,7 +45,7 @@
   // S
   {
     "name": "SalesTouch",
-    "description": "The LinkedIn MCP for AI agents.",
+    "description": "SalesTouch is a remote LinkedIn MCP that gives AI agents the tools to find and research prospects and manage outreach and conversations.",
     "url": "https://www.salestouch.io",
     "tags": ["LinkedIn", "MCP", "AI Agent"],
     "add_date": "2026-10-31"
