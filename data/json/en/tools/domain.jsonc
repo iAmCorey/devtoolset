@@ -17,6 +17,12 @@
 [
   // A
   // B
+  {
+    "name": "BuyerNova Domain Health Checker",
+    "description": "Free browser-based MX, SPF, DKIM, and DMARC domain health checker and DNS record generator for email deliverability.",
+    "url": "https://buyernova.com/tools/domain-health-checker",
+    "tags": ["DNS", "Email", "Domain"]
+  },
   // C
   {
     "name": "Cloudflare",
