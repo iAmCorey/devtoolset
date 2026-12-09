@@ -67,6 +67,16 @@
   // K
   // L
   // M
+  {
+    "name": "Meldom",
+    "description": "The command center for AI coding agents: run them side by side, each in its own isolated workspace, and stay in control from your phone.",
+    "url": "https://meldom.com/",
+    "tags": [
+      "AI",
+      "Coding Agents",
+      "Productivity"
+    ]
+  },
   // N
   {
     "name": "NetBeans",

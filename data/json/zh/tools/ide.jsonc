@@ -67,6 +67,16 @@
   // K
   // L
   // M
+  {
+    "name": "Meldom",
+    "description": "AI 编程智能体的指挥中心：让多个智能体并行工作，各自拥有独立的工作区，并可在手机上随时掌控进度。",
+    "url": "https://meldom.com/",
+    "tags": [
+      "AI",
+      "Coding Agents",
+      "Productivity"
+    ]
+  },
   // N
   {
     "name": "NetBeans",
