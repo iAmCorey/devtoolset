@@ -18,6 +18,15 @@
 [
   // A
   // B
+  {
+    "name": "Beiluo API",
+    "description": "A hosted gateway for developers to call AI models using OpenAI-compatible, Anthropic Messages, and Gemini APIs. Usage is metered.",
+    "url": "https://beiluoxi.xyz/",
+    "tags": [
+      "API",
+      "LLM"
+    ]
+  },
   // C
   // D
   // E
