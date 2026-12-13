@@ -65,6 +65,12 @@
     "tags": ["Redirect", "Analysis"]
   },
   // S
+  {
+    "name": "Super Agent",
+    "description": "An always-on AI agent that runs coding agents like Claude Code and Codex across your Mac and Windows computers, reachable from the web, WeChat or Telegram.",
+    "url": "https://super-agent.team/",
+    "tags": ["AI Agent", "Automation", "Coding Agent"]
+  },
   // T
   // U
   // V
