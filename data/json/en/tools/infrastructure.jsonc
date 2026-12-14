@@ -24,6 +24,13 @@
   // F
   // G
   // H
+  {
+    "name": "Hydromancer",
+    "description": "Real-time and historical Hyperliquid market data infrastructure: low-latency WebSocket order book and liquidation streams, batch REST APIs, and a free S3 Parquet archive.",
+    "url": "https://hydromancer.xyz/data-streaming",
+    "tags": ["API", "WebSocket", "Data"],
+    "add_date": "2026-12-14"
+  },
   // I
   {
     "name": "LLM GPU Helper",
