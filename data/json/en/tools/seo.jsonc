@@ -33,6 +33,13 @@
   // D
   // E
   // F
+  {
+    "name": "Fivizo SEO Audit",
+    "description": "Free SEO audit tool that checks on-page SEO, technical issues, performance, and Google Search health for any website.",
+    "url": "https://fivizo.com/seo-audit",
+    "tags": ["seo audit", "technical seo", "site health"],
+    "add_date": "2026-12-17"
+  },
   // G
   {
     "name": "Google Search Console",
