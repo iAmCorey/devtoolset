@@ -47,6 +47,12 @@
     "url": "https://freesets.vercel.app/"
   },
   // G
+  {
+    "name": "Gelatin UI",
+    "description": "React components and blocks for shadcn projects, with free and Pro items",
+    "url": "https://gelatinui.com/",
+    "tags": ["react", "shadcn", "tailwind"]
+  },
   // H
   // I
   {
@@ -97,29 +103,9 @@
   },
   // T
   {
-    "name": "Tailwind CSS",
-    "description": "A utility-first CSS framework",
-    "url": "https://tailwindcss.com/"
-  },
-  {
     "name": "Tailbits",
     "description": "Tailwind CSS components and templates",
     "url": "https://tailbits.com/"
-  },
-  {
-    "name": "Tailwind Toolbox",
-    "description": "Free components and templates for Tailwind CSS",
-    "url": "https://tailwindtoolbox.com/"
-  },
-  {
-    "name": "Tailwind Awesome",
-    "description": "Curated list of Tailwind CSS resources",
-    "url": "https://tailwindawesome.com/"
-  },
-  {
-    "name": "TailSpark",
-    "description": "Tailwind CSS components and design resources",
-    "url": "https://tailspark.co/"
   },
   {
     "name": "TailSC",
@@ -127,9 +113,29 @@
     "url": "https://tailsc.com/"
   },
   {
+    "name": "TailSpark",
+    "description": "Tailwind CSS components and design resources",
+    "url": "https://tailspark.co/"
+  },
+  {
+    "name": "Tailwind Awesome",
+    "description": "Curated list of Tailwind CSS resources",
+    "url": "https://tailwindawesome.com/"
+  },
+  {
     "name": "Tailwind Components",
     "description": "Collection of components found on the internet",
     "url": "https://github.com/unlight/tailwind-components/"
+  },
+  {
+    "name": "Tailwind CSS",
+    "description": "A utility-first CSS framework",
+    "url": "https://tailwindcss.com/"
+  },
+  {
+    "name": "Tailwind Toolbox",
+    "description": "Free components and templates for Tailwind CSS",
+    "url": "https://tailwindtoolbox.com/"
   },
   // U
   {
