@@ -24,6 +24,12 @@
   },
   // B
   {
+    "name": "B2B Influencers",
+    "description": "Query the read-only API or MCP server to find software engineering creators by topic and compare their past sponsor mentions.",
+    "url": "https://b2binfluencer.marketing/for-agents/",
+    "tags": ["API", "MCP", "developer relations"]
+  },
+  {
     "name": "BuzzSumo",
     "description": "A powerful tool to find the most shared content and trending topics across social media platforms, providing valuable content insights.",
     "url": "https://buzzsumo.com/",

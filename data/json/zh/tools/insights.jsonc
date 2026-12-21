@@ -24,6 +24,12 @@
   },
   // B
   {
+    "name": "B2B Influencers",
+    "description": "通过只读 API 或 MCP 服务按主题查找软件工程领域的内容创作者，比较他们以往提及的赞助商。",
+    "url": "https://b2binfluencer.marketing/for-agents/",
+    "tags": ["API", "MCP", "开发者关系"]
+  },
+  {
     "name": "BuzzSumo",
     "description": "一个强大的工具，用于查找社交媒体平台上最受分享的内容和热门话题，提供有价值的内容洞察。",
     "url": "https://buzzsumo.com/",
