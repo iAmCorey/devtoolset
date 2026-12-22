@@ -37,6 +37,12 @@
   // K
   // L
   // M
+  {
+    "name": "MixAI",
+    "description": "Compare prices across routing groups and call DeepSeek, Qwen and Claude from an OpenAI-compatible client.",
+    "url": "https://imixai.xyz",
+    "tags": ["LLM", "API", "Gateway"]
+  },
   // N
   // O
   // P

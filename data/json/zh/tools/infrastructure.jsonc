@@ -37,6 +37,12 @@
   // K
   // L
   // M
+  {
+    "name": "MixAI",
+    "description": "多模型 API 网关，可按分组比较同一模型的价格，用 OpenAI 兼容客户端调用 DeepSeek、Qwen 和 Claude。",
+    "url": "https://imixai.xyz",
+    "tags": ["LLM", "API", "Gateway"]
+  },
   // N
   // O
   // P
