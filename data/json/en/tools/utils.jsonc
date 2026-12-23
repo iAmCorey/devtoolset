@@ -18,6 +18,12 @@
 [
   // A
   // B
+  {
+    "name": "BestMCPServers",
+    "description": "Searchable directory of 4,900+ Model Context Protocol (MCP) servers with copy-paste install configs for Claude, Cursor, and VS Code.",
+    "url": "https://bestmcpservers.ai/",
+    "tags": ["MCP", "AI", "Developer Tools"]
+  },
   // C
   {
     "name": "Cert Decoder",
