@@ -52,6 +52,12 @@
   // J
   // K
   // L
+  {
+    "name": "LoopVideo",
+    "description": "A free online tool to loop any video in the browser without a visible restart, with an AI seamless bridge plus local crop, resize, speed and GIF utilities.",
+    "url": "https://loopvideo.app/",
+    "tags": ["video", "loop", "GIF"]
+  },
   // M
   // N
   // O
