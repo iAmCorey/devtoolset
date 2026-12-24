@@ -61,6 +61,13 @@
     "url": "https://paddle.com/",
     "tags": ["payment", "subscriptions", "global"]
   },
+  {
+    "name": "Plandalf",
+    "description": "A checkout for the website you already have, with an SDK, a REST API and payments through your own Stripe account.",
+    "url": "https://plandalf.com/",
+    "tags": ["payment", "checkout", "API"],
+    "add_date": "2026-12-24"
+  },
   // Q
   // R
   // S
