@@ -17,6 +17,7 @@
 
 [
   // A
+  {"name": "ApiPass", "description": "One API for AI models, with pay-as-you-go access to text and image generation.", "url": "https://apipass.dev", "tags": ["AI", "API"]},
   // B
   // C
   // D
