@@ -58,6 +58,12 @@
     "tags": ["community", "promotion", "discussion"]
   },
   // S
+  {
+    "name": "Set to Send",
+    "description": "Schedules Bluesky and Pinterest posts from one calendar, with a REST API, signed webhooks and an MCP server. Free plan: 10 posts a month.",
+    "url": "https://settosend.com/developers",
+    "tags": ["promotion", "API", "MCP"]
+  },
   // T
   // U
   // V
