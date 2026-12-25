@@ -48,6 +48,13 @@
   // L
   // M
   // N
+  {
+    "name": "NeuLume OCR",
+    "description": "专注视频画面硬字幕与批量图片 OCR 识别（导出 SRT/WebVTT、XLSX/JSONL），提供在线批量 API v1 与本地 stdio MCP 连接器。",
+    "url": "https://ocr.neulume.ai/en/developers/",
+    "tags": ["OCR", "字幕", "MCP"],
+    "add_date": "2026-12-26"
+  },
   // O
   // P
   // Q

@@ -54,6 +54,13 @@
   // L
   // M
   // N
+  {
+    "name": "NeuLume OCR",
+    "description": "OCR API and web tool for extracting burned-in subtitles from video frames (SRT/WebVTT) and batch OCR of up to 1,000 images (XLSX/JSONL), with a local stdio MCP server.",
+    "url": "https://ocr.neulume.ai/en/developers/",
+    "tags": ["OCR", "Subtitles", "MCP"],
+    "add_date": "2026-12-26"
+  },
   // O
   // P
   // Q
