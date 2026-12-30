@@ -16,6 +16,12 @@
 
 [
   // A
+  {
+    "name": "Altworthy",
+    "description": "开发者可以免费提交应用，让想换掉科技巨头旗下软件的用户找到它。用户可以在网站上或通过 MCP 比较各款软件的归属、价格和许可证。",
+    "url": "https://altworthy.com/submit",
+    "tags": ["软件目录", "产品推广", "MCP"]
+  },
   // B
   // C
   // D
