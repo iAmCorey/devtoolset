@@ -16,6 +16,12 @@
 
 [
   // A
+  {
+    "name": "Altworthy",
+    "description": "Developers can submit an app for free to reach people looking for alternatives to Big Tech software. Readers can compare ownership, pricing and licenses on the site or through MCP.",
+    "url": "https://altworthy.com/submit",
+    "tags": ["directory", "software", "MCP"]
+  },
   // B
   // C
   // D
