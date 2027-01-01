@@ -34,6 +34,11 @@
   // K
   // L
   {
+    "name": "LaunchPine",
+    "description": "A free directory where indie developers can preview a product listing from a URL and submit it for review.",
+    "url": "https://launchpine.app/"
+  },
+  {
     "name": "Linux.do",
     "description": "A community of developers and tech enthusiasts where you can share and discuss products, ideas, and technology.",
     "url": "https://linux.do/",
