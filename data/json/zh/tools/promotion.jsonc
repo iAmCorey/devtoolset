@@ -34,6 +34,11 @@
   // K
   // L
   {
+    "name": "LaunchPine",
+    "description": "独立开发者可以通过网址预览产品介绍，编辑后免费提交收录。",
+    "url": "https://launchpine.app/"
+  },
+  {
     "name": "Linux.do",
     "description": "一个开发者和科技爱好者的社区，你可以在这里分享和讨论产品、想法和技术。",
     "url": "https://linux.do/",
